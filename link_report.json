@@ -1,0 +1,32 @@
+{
+ "days": {
+  "2026-12-10": {
+   "data": 10291,
+   "differs": 490,
+   "dup": 0,
+   "files": 1222,
+   "incomplete": 1614,
+   "library": 560,
+   "missing": 18267,
+   "name": 37445,
+   "nocompile": 0,
+   "sha": "7082225bf6c7368d4fd1232ae42565003f86045b",
+   "unknown": 14183,
+   "unresolved": 80746
+  },
+  "2026-12-11": {
+   "data": 10219,
+   "differs": 489,
+   "dup": 0,
+   "files": 1222,
+   "incomplete": 1601,
+   "library": 589,
+   "missing": 18238,
+   "name": 36759,
+   "nocompile": 0,
+   "sha": "8a65cf92506ddb0cfeaf89fc99b97c336aa7a58b",
+   "unknown": 14163,
+   "unresolved": 79968
+  }
+ }
+}
